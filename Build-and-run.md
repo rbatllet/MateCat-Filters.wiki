@@ -1,4 +1,4 @@
-To build this project you need Java 8 and Maven.
+To build this project you need Java 8 (or higher version) and Maven.
 
 First go into the *pom.xml* file,  find the `<okapi.commit>` tag and copy the hash contained.
 Now you have to install the Okapi code in your local Maven repository. Pay attention to check out to the commit copied before.
