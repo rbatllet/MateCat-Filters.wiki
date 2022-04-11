@@ -69,7 +69,7 @@ The returned value is always a JSON.
 #### Example:
 
     $ curl 'http://localhost:8732/AutomationService/xliff2source' \
-      -F 'xliffContent=@source.docx.xlf'
+      -F 'file=@source.docx.xlf'
     {
       "filename":"source.docx",
       "documentContent":"UEsDBBQACAgIAM94akcAAAAAAAAA...
