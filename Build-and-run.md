@@ -14,14 +14,14 @@ Then:
 	$ cd MateCat-Filters/filters
 	$ mvn clean package -DskipTests
 
-With instructions above you have built the `filters-1.2.9.jar` in the `filters/target` folder.
+With instructions above you have built the `filters-1.2.10.jar` in the `filters/target` folder.
 To run it just type:
 
 	$ cd target
 	$ cp ../src/main/resources/config.sample.properties config.properties
-	$ java -cp ".:filters-1.2.9.jar" com.matecat.converter.Main
+	$ java -cp ".:filters-1.2.10.jar" com.matecat.converter.Main
 
-**Note**: You should use ".;filters-1.2.9.jar" (notice the semicolon) if you are on Windows.
+**Note**: You should use ".;filters-1.2.10.jar" (notice the semicolon) if you are on Windows.
 
 Give a look to the default configuration in the `config.properties` file and adapt it to your needs.
 
